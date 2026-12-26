@@ -1,0 +1,5 @@
+
+/* General Settings */
+function showMessage() {
+    alert("Welcome to my portfolio website!");
+}
